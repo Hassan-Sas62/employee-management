@@ -1,0 +1,62 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.header {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.employees {
+    display: flex;
+    padding: 20px;
+}
+
+.employees__names,
+.employees__single {
+    width: 50%;
+    background: white;
+    padding: 15px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.employees__names--list div {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.employees__names--list div:hover {
+    background: #ecf0f1;
+}
+
+.addEmployee {
+    padding: 20px;
+}
+
+.addEmployee_create {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.addEmployee_create input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}

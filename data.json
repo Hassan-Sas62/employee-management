@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "firstName": "Ali",
+    "lastName": "Ahmed",
+    "email": "ali@gmail.com",
+    "contactNumber": "0600000000",
+    "salary": 5000,
+    "address": "Casablanca",
+    "dob": "1998-05-10"
+  },
+  {
+    "id": 2,
+    "firstName": "Sara",
+    "lastName": "Youssef",
+    "email": "sara@gmail.com",
+    "contactNumber": "0611111111",
+    "salary": 6000,
+    "address": "Rabat",
+    "dob": "1997-08-15"
+  }
+]

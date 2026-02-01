@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="app">
+
+    <header class="header">
+        <h1>Employee Database Management</h1>
+        <button class="createEmployee">Add Employee</button>
+    </header>
+
+    <div class="employees">
+
+        <div class="employees__names">
+            <h3>Employee List</h3>
+            <div class="employees__names--list"></div>
+        </div>
+
+        <div class="employees__single">
+            <h3>Employee Information</h3>
+            <div class="employees__single--info">
+                Select an employee
+            </div>
+        </div>
+
+    </div>
+
+    <div class="addEmployee">
+        <form class="addEmployee_create">
+            <h3>Add New Employee</h3>
+
+            <input type="text" name="firstName" placeholder="First Name" required />
+            <input type="text" name="lastName" placeholder="Last Name" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <input type="number" name="contactNumber" placeholder="Contact Number" required />
+            <input type="number" name="salary" placeholder="Salary" required />
+            <input type="text" name="address" placeholder="Address" required />
+            <input type="date" name="dob" required />
+
+            <input type="submit" value="Add Employee" />
+        </form>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
